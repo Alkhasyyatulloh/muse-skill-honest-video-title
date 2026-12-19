@@ -46,3 +46,10 @@ This skill does not write deceptive clickbait, fake shock titles, or claims the 
 ## License
 
 MIT. See `LICENSE`.
+
+## Donate
+
+If this skill helps you, you can support the work with a donation via PayPal: **alkhasyatulloh14@gmail.com**
+
+Thank you!
+
